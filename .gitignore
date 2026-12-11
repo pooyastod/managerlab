@@ -69,3 +69,8 @@ __pycache__/
 .agents/
 .pytest_cache/
 .env
+
+# Hugging Face Space: published model output only (see space/README.md)
+!space/data/rankings.parquet
+!space/data/scenarios.parquet
+space/data/*_*.parquet

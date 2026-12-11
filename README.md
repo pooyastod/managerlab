@@ -5,6 +5,8 @@ A football-manager analytics project built from free, public data. It covers 11 
 1. **A research question.** How does a manager's performance at one level translate to another? And which manager suits which club, in which league position?
 2. **A local web app (managerlab)** for exploring it: manager, club and player pages, every league on one strength scale, rankings against expectation, and a hiring simulator that ranks candidates for any club at any date.
 
+**▶ Try the hiring simulator online:** [huggingface.co/spaces/pooyastod/managerlab](https://huggingface.co/spaces/pooyastod/managerlab). It's a lighter demo of the results-based model, with precomputed lists for 12 leagues from 2012-13 to 2026-27 (see [`space/`](space/)).
+
 ![Hiring simulator: candidates for Tottenham Hotspur before the 2026-27 season, ranked by predicted points above expectation over their first 19 games](docs/img/hiring.png)
 
 *The hiring simulator: candidates for Tottenham Hotspur on 1 August 2026, ranked by the points per game above expectation predicted for their first 19 games. Manager photos are hidden in these screenshots.*

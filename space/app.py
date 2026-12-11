@@ -7,7 +7,8 @@ import pathlib
 import gradio as gr
 import pandas as pd
 
-D = pathlib.Path(__file__).resolve().parent / "data"
+HERE = pathlib.Path(__file__).resolve().parent
+D = HERE / "data" if (HERE / "data" / "scenarios.parquet").exists() else HERE   # data/ or next to app.py
 S = pd.read_parquet(D / "scenarios.parquet")
 W = pd.read_parquet(D / "rankings.parquet")
 

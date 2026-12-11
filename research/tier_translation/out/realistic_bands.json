@@ -1,0 +1,16 @@
+{
+ "realistic": {
+  "last_lo": -1.0,
+  "last_hi": 1.021,
+  "best_hi": 1.385,
+  "share_of_hires": 0.878
+ },
+ "strict": {
+  "last_lo": -0.447,
+  "last_hi": 0.351,
+  "best_hi": 0.676,
+  "share_of_hires": 0.431
+ },
+ "n_hires": 2695,
+ "note": "strength of the manager's last club (and best club so far) minus the hiring club's expected strength, goals per game on the one rating scale; bands from real hires 1996-2026"
+}

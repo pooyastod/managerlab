@@ -1,0 +1,121 @@
+trained_on,model,outcome,fifth,realised_vs_situation
+y19,simulator (ridge),y19,1,-0.03230725426973165
+y19,simulator (ridge),y19,2,-0.10016651765450667
+y19,simulator (ridge),y19,3,-0.05957741681989779
+y19,simulator (ridge),y19,4,-0.012961182273120375
+y19,simulator (ridge),y19,5,0.09647610783038275
+y19,simulator (ridge),y19_sq,1,0.005380296833840577
+y19,simulator (ridge),y19_sq,2,-0.06736532628184654
+y19,simulator (ridge),y19_sq,3,-0.028210979981522215
+y19,simulator (ridge),y19_sq,4,0.008758306037501119
+y19,simulator (ridge),y19_sq,5,0.021672995100139075
+y19,simulator (ridge),y19_odds,1,-0.03286717745921263
+y19,simulator (ridge),y19_odds,2,-0.0375893527213199
+y19,simulator (ridge),y19_odds,3,0.02251721507708021
+y19,simulator (ridge),y19_odds,4,0.0038757498325547655
+y19,simulator (ridge),y19_odds,5,0.01662647943840568
+y19,"+ club situation (squad, players, money, windows, league, club)",y19,1,-0.08831632091552734
+y19,"+ club situation (squad, players, money, windows, league, club)",y19,2,-0.1415291432467831
+y19,"+ club situation (squad, players, money, windows, league, club)",y19,3,-0.15603206336872155
+y19,"+ club situation (squad, players, money, windows, league, club)",y19,4,-0.11879143869917941
+y19,"+ club situation (squad, players, money, windows, league, club)",y19,5,-0.07708992037098007
+y19,"+ club situation (squad, players, money, windows, league, club)",y19_sq,1,-0.05739186420204797
+y19,"+ club situation (squad, players, money, windows, league, club)",y19_sq,2,-0.11045485988854697
+y19,"+ club situation (squad, players, money, windows, league, club)",y19_sq,3,-0.1415669650029055
+y19,"+ club situation (squad, players, money, windows, league, club)",y19_sq,4,-0.10858186263596462
+y19,"+ club situation (squad, players, money, windows, league, club)",y19_sq,5,-0.11642264696212715
+y19,"+ club situation (squad, players, money, windows, league, club)",y19_odds,1,-0.07779528866699341
+y19,"+ club situation (squad, players, money, windows, league, club)",y19_odds,2,-0.1458890741750766
+y19,"+ club situation (squad, players, money, windows, league, club)",y19_odds,3,-0.08397032824501119
+y19,"+ club situation (squad, players, money, windows, league, club)",y19_odds,4,-0.07387629736116483
+y19,"+ club situation (squad, players, money, windows, league, club)",y19_odds,5,-0.12287730830990837
+y19,+ manager money and style history,y19,1,-0.11890194171874575
+y19,+ manager money and style history,y19,2,-0.13844276122703128
+y19,+ manager money and style history,y19,3,-0.17605644973965723
+y19,+ manager money and style history,y19,4,-0.11855201040776532
+y19,+ manager money and style history,y19,5,-0.0853789836814589
+y19,+ manager money and style history,y19_sq,1,-0.10008187347656819
+y19,+ manager money and style history,y19_sq,2,-0.1017266288466026
+y19,+ manager money and style history,y19_sq,3,-0.16277418164196414
+y19,+ manager money and style history,y19_sq,4,-0.12099211332514813
+y19,+ manager money and style history,y19_sq,5,-0.10493450395516717
+y19,+ manager money and style history,y19_odds,1,-0.08654261452786643
+y19,+ manager money and style history,y19_odds,2,-0.15950137880318574
+y19,+ manager money and style history,y19_odds,3,-0.11909342405478761
+y19,+ manager money and style history,y19_odds,4,-0.09554313418378436
+y19,+ manager money and style history,y19_odds,5,-0.10113797792213977
+y19,everything (+ new manager x club terms),y19,1,-0.1546347919419243
+y19,everything (+ new manager x club terms),y19,2,-0.14678435457275898
+y19,everything (+ new manager x club terms),y19,3,-0.14453491926234271
+y19,everything (+ new manager x club terms),y19,4,-0.14810247698275836
+y19,everything (+ new manager x club terms),y19,5,-0.08128199752936592
+y19,everything (+ new manager x club terms),y19_sq,1,-0.13387319076536355
+y19,everything (+ new manager x club terms),y19_sq,2,-0.1278669791844773
+y19,everything (+ new manager x club terms),y19_sq,3,-0.13914121075972816
+y19,everything (+ new manager x club terms),y19_sq,4,-0.1287092428624443
+y19,everything (+ new manager x club terms),y19_sq,5,-0.0991838202335967
+y19,everything (+ new manager x club terms),y19_odds,1,-0.14266661886911333
+y19,everything (+ new manager x club terms),y19_odds,2,-0.15131144870489285
+y19,everything (+ new manager x club terms),y19_odds,3,-0.11122557137604028
+y19,everything (+ new manager x club terms),y19_odds,4,-0.11320189114678716
+y19,everything (+ new manager x club terms),y19_odds,5,-0.08134055476085958
+y19_sq,simulator (ridge),y19,1,-0.055162251663243456
+y19_sq,simulator (ridge),y19,2,-0.0633573898676261
+y19_sq,simulator (ridge),y19,3,-0.09895780878666074
+y19_sq,simulator (ridge),y19,4,0.001604713291130464
+y19_sq,simulator (ridge),y19,5,0.12192800278606483
+y19_sq,simulator (ridge),y19_sq,1,-0.02884613350012129
+y19_sq,simulator (ridge),y19_sq,2,-0.020203946458487106
+y19_sq,simulator (ridge),y19_sq,3,-0.07297794583015657
+y19_sq,simulator (ridge),y19_sq,4,0.02597693453536748
+y19_sq,simulator (ridge),y19_sq,5,0.05210188641726558
+y19_sq,simulator (ridge),y19_odds,1,-0.026620074894968062
+y19_sq,simulator (ridge),y19_odds,2,-0.03952709566616952
+y19_sq,simulator (ridge),y19_odds,3,-0.017811162902520015
+y19_sq,simulator (ridge),y19_odds,4,0.017592233872267504
+y19_sq,simulator (ridge),y19_odds,5,0.05228419415509717
+y19_sq,"+ club situation (squad, players, money, windows, league, club)",y19,1,-0.11028423487777661
+y19_sq,"+ club situation (squad, players, money, windows, league, club)",y19,2,-0.16111621382146624
+y19_sq,"+ club situation (squad, players, money, windows, league, club)",y19,3,-0.14980262524654558
+y19_sq,"+ club situation (squad, players, money, windows, league, club)",y19,4,-0.11306021166592932
+y19_sq,"+ club situation (squad, players, money, windows, league, club)",y19,5,-0.03731339254843076
+y19_sq,"+ club situation (squad, players, money, windows, league, club)",y19_sq,1,-0.07404970341205701
+y19_sq,"+ club situation (squad, players, money, windows, league, club)",y19_sq,2,-0.13252475859380253
+y19_sq,"+ club situation (squad, players, money, windows, league, club)",y19_sq,3,-0.13912498410638457
+y19_sq,"+ club situation (squad, players, money, windows, league, club)",y19_sq,4,-0.1058045978981417
+y19_sq,"+ club situation (squad, players, money, windows, league, club)",y19_sq,5,-0.07390336199072818
+y19_sq,"+ club situation (squad, players, money, windows, league, club)",y19_odds,1,-0.10264372777140511
+y19_sq,"+ club situation (squad, players, money, windows, league, club)",y19_odds,2,-0.15981998074258108
+y19_sq,"+ club situation (squad, players, money, windows, league, club)",y19_odds,3,-0.07427692021874784
+y19_sq,"+ club situation (squad, players, money, windows, league, club)",y19_odds,4,-0.07447279710783507
+y19_sq,"+ club situation (squad, players, money, windows, league, club)",y19_odds,5,-0.08240505687738127
+y19_sq,+ manager money and style history,y19,1,-0.13968286977921845
+y19_sq,+ manager money and style history,y19,2,-0.13330859309142734
+y19_sq,+ manager money and style history,y19,3,-0.1942548934279249
+y19_sq,+ manager money and style history,y19,4,-0.1177670038426183
+y19_sq,+ manager money and style history,y19,5,-0.044748617062731755
+y19_sq,+ manager money and style history,y19_sq,1,-0.11466177268566735
+y19_sq,+ manager money and style history,y19_sq,2,-0.10507083442379213
+y19_sq,+ manager money and style history,y19_sq,3,-0.18267424431289722
+y19_sq,+ manager money and style history,y19_sq,4,-0.11286755028232508
+y19_sq,+ manager money and style history,y19_sq,5,-0.06860313911012636
+y19_sq,+ manager money and style history,y19_odds,1,-0.11526477462948449
+y19_sq,+ manager money and style history,y19_odds,2,-0.15327728446924152
+y19_sq,+ manager money and style history,y19_odds,3,-0.13023484534730553
+y19_sq,+ manager money and style history,y19_odds,4,-0.09297910747862256
+y19_sq,+ manager money and style history,y19_odds,5,-0.061128005294877934
+y19_sq,everything (+ new manager x club terms),y19,1,-0.16249326513721402
+y19_sq,everything (+ new manager x club terms),y19,2,-0.15936456678880276
+y19_sq,everything (+ new manager x club terms),y19,3,-0.1560688488734235
+y19_sq,everything (+ new manager x club terms),y19,4,-0.15210844145657954
+y19_sq,everything (+ new manager x club terms),y19,5,-0.04576510876905459
+y19_sq,everything (+ new manager x club terms),y19_sq,1,-0.1373402260385699
+y19_sq,everything (+ new manager x club terms),y19_sq,2,-0.13473352612506445
+y19_sq,everything (+ new manager x club terms),y19_sq,3,-0.15619880423713792
+y19_sq,everything (+ new manager x club terms),y19_sq,4,-0.1342549164086674
+y19_sq,everything (+ new manager x club terms),y19_sq,5,-0.06682963086751764
+y19_sq,everything (+ new manager x club terms),y19_odds,1,-0.14563528426411873
+y19_sq,everything (+ new manager x club terms),y19_odds,2,-0.17511037213226036
+y19_sq,everything (+ new manager x club terms),y19_odds,3,-0.10892227980027593
+y19_sq,everything (+ new manager x club terms),y19_odds,4,-0.11656800909390337
+y19_sq,everything (+ new manager x club terms),y19_odds,5,-0.053790009721636216

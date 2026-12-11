@@ -1,0 +1,22 @@
+# database and data loading
+sqlalchemy>=2.0
+psycopg[binary]>=3.1
+alembic
+pandas
+numpy
+requests
+SPARQLWrapper
+rapidfuzz
+# web app (localhost:8504)
+fastapi
+uvicorn[standard]
+httpx            # background warm-up at start and the tests
+# corrections app (localhost:8503)
+streamlit
+plotly
+# research scripts (research/tier_translation)
+statsmodels
+scipy
+scikit-learn
+# tests
+pytest

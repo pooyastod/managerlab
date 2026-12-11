@@ -1,0 +1,328 @@
+{
+ "models": {
+  "y19": {
+   "cols": [
+    "mid_season",
+    "bottom",
+    "top",
+    "pre_form",
+    "strong_team",
+    "lower_tier",
+    "prior",
+    "exp_games",
+    "first_job",
+    "step_up",
+    "age_c",
+    "level_gap",
+    "years_out_c",
+    "same_country",
+    "prev_club_here",
+    "prior x mid_season",
+    "prior x bottom",
+    "prior x strong_team",
+    "prior x lower_tier",
+    "exp x bottom",
+    "exp x strong_team",
+    "first_job x mid_season",
+    "age x bottom",
+    "step_up x strong_team",
+    "step_up x lower_tier",
+    "level_gap x strong_team"
+   ],
+   "coef": {
+    "const": 0.11316985969610627,
+    "mid_season": -0.055899167515308705,
+    "bottom": -0.07655636192248036,
+    "top": 0.14982650207514328,
+    "pre_form": 0.04667657911648534,
+    "strong_team": -0.07059636748722314,
+    "lower_tier": -0.01540333757421036,
+    "prior": 0.3967394701135797,
+    "exp_games": 0.0014459483449115237,
+    "first_job": -0.046663141384208046,
+    "step_up": -0.034785063927409265,
+    "age_c": -0.005238497840477824,
+    "level_gap": 0.052683981311170226,
+    "years_out_c": -0.001071103238824227,
+    "same_country": -0.07018270882726269,
+    "prev_club_here": -0.012530237106391885,
+    "prior x mid_season": -0.22196324189336633,
+    "prior x bottom": 0.1189747629881618,
+    "prior x strong_team": 0.917950546387487,
+    "prior x lower_tier": -0.061395879213333726,
+    "exp x bottom": 0.0051243745985969265,
+    "exp x strong_team": -0.00828146192325056,
+    "first_job x mid_season": 0.030331603319462254,
+    "age x bottom": -0.005697647275761383,
+    "step_up x strong_team": 0.06323142412347416,
+    "step_up x lower_tier": -0.01213394521657462,
+    "level_gap x strong_team": 0.10478559314743201
+   },
+   "se": {
+    "const": 0.03285135295667538,
+    "mid_season": 0.016303877646845506,
+    "bottom": 0.02429854764420868,
+    "top": 0.02648079882876082,
+    "pre_form": 0.012827937534892218,
+    "strong_team": 0.06751400033628639,
+    "lower_tier": 0.01594409577314888,
+    "prior": 0.09735459085897237,
+    "exp_games": 0.0062479120162058305,
+    "first_job": 0.04226592460377914,
+    "step_up": 0.02608514943762162,
+    "age_c": 0.00976122620769639,
+    "level_gap": 0.012751933259303476,
+    "years_out_c": 0.004371322520409695,
+    "same_country": 0.020075991756177972,
+    "prev_club_here": 0.018657572689038508,
+    "prior x mid_season": 0.1250601303142536,
+    "prior x bottom": 0.15808646372775673,
+    "prior x strong_team": 0.19861422686954355,
+    "prior x lower_tier": 0.12235861902672518,
+    "exp x bottom": 0.006426762076018749,
+    "exp x strong_team": 0.014982532569926753,
+    "first_job x mid_season": 0.02661670150695242,
+    "age x bottom": 0.017810824929975214,
+    "step_up x strong_team": 0.06897862166946805,
+    "step_up x lower_tier": 0.02303558521822852,
+    "level_gap x strong_team": 0.03655235114748388
+   },
+   "n": 4240,
+   "resid_sd_19": 0.321037000886436,
+   "tau_hire": 0.16126642924463666
+  },
+  "y19_sq": {
+   "cols": [
+    "mid_season",
+    "bottom",
+    "top",
+    "pre_form",
+    "strong_team",
+    "prior",
+    "exp_games",
+    "first_job",
+    "step_up",
+    "age_c",
+    "level_gap",
+    "years_out_c",
+    "same_country",
+    "prev_club_here",
+    "prior x mid_season",
+    "prior x bottom",
+    "prior x strong_team",
+    "exp x bottom",
+    "exp x strong_team",
+    "first_job x mid_season",
+    "age x bottom",
+    "step_up x strong_team",
+    "level_gap x strong_team"
+   ],
+   "coef": {
+    "const": 0.11983497487129843,
+    "mid_season": -0.056877747979971055,
+    "bottom": -0.045503573014995864,
+    "top": 0.1549623943083019,
+    "pre_form": 0.030169882840463933,
+    "strong_team": -0.2452799254369406,
+    "prior": 0.3578811534186352,
+    "exp_games": -0.009186669240029779,
+    "first_job": -0.06801151992270299,
+    "step_up": -0.03163531425812798,
+    "age_c": 0.008015369372327942,
+    "level_gap": 0.04032440014395742,
+    "years_out_c": -0.006074286220105519,
+    "same_country": -0.052944956937795246,
+    "prev_club_here": -0.04549715274593686,
+    "prior x mid_season": -0.12482363231990914,
+    "prior x bottom": -0.12643313098809653,
+    "prior x strong_team": 1.0403870934870398,
+    "exp x bottom": 0.0037899253878421095,
+    "exp x strong_team": -0.009598945192812626,
+    "first_job x mid_season": 0.0038113802122842757,
+    "age x bottom": -0.016518892178762862,
+    "step_up x strong_team": -1.718164021993876e-05,
+    "level_gap x strong_team": 0.13954701862865704
+   },
+   "se": {
+    "const": 0.04154749291197041,
+    "mid_season": 0.021821315680674313,
+    "bottom": 0.03881232525404476,
+    "top": 0.03490058876642795,
+    "pre_form": 0.017431122271113562,
+    "strong_team": 0.07076732850567131,
+    "prior": 0.11839755916346349,
+    "exp_games": 0.008704667261886392,
+    "first_job": 0.05873105642040271,
+    "step_up": 0.036501448699004506,
+    "age_c": 0.012759580841622176,
+    "level_gap": 0.01972392548310774,
+    "years_out_c": 0.0062098176570553575,
+    "same_country": 0.0234432990952978,
+    "prev_club_here": 0.026627987165120433,
+    "prior x mid_season": 0.16237635587256813,
+    "prior x bottom": 0.22841993477762507,
+    "prior x strong_team": 0.20036675888939587,
+    "exp x bottom": 0.010377885754227276,
+    "exp x strong_team": 0.016064371190328733,
+    "first_job x mid_season": 0.040185995227296316,
+    "age x bottom": 0.024027553429973675,
+    "step_up x strong_team": 0.07387926992866832,
+    "level_gap x strong_team": 0.04325898418656788
+   },
+   "n": 2039,
+   "resid_sd_19": 0.3087370926181512,
+   "tau_hire": 0.1351321487339958
+  }
+ },
+ "calibration": {
+  "y19": {
+   "top_flight": 0.7528457738349242,
+   "lower_tiers": 0.3505082933064369
+  },
+  "y19_sq": {
+   "top_flight": 0.6599308705650427
+  }
+ },
+ "clip": {
+  "level_gap": [
+   -1.04,
+   1.05
+  ],
+  "years_out_c": [
+   0,
+   5
+  ]
+ },
+ "validation_top_flights": {
+  "y19->y19": {
+   "slope": 0.7528457738349242,
+   "top_minus_bottom_fifth": 0.1248804016633159
+  },
+  "y19->y19_sq": {
+   "slope": 0.09967509838167421,
+   "top_minus_bottom_fifth": -0.04973782070629119
+  },
+  "y19->y19_odds": {
+   "slope": 0.30783704574179793,
+   "top_minus_bottom_fifth": 0.10684247364784072
+  },
+  "y19_sq->y19": {
+   "slope": 1.140733132154849,
+   "top_minus_bottom_fifth": 0.24083925708517445
+  },
+  "y19_sq->y19_sq": {
+   "slope": 0.6599308705650427,
+   "top_minus_bottom_fifth": 0.03707037825529929
+  },
+  "y19_sq->y19_odds": {
+   "slope": 0.2611258249824116,
+   "top_minus_bottom_fifth": 0.27851168198633947
+  }
+ },
+ "cols": [
+  "mid_season",
+  "bottom",
+  "top",
+  "pre_form",
+  "strong_team",
+  "lower_tier",
+  "prior",
+  "exp_games",
+  "first_job",
+  "step_up",
+  "age_c",
+  "level_gap",
+  "years_out_c",
+  "same_country",
+  "prev_club_here",
+  "prior x mid_season",
+  "prior x bottom",
+  "prior x strong_team",
+  "prior x lower_tier",
+  "exp x bottom",
+  "exp x strong_team",
+  "first_job x mid_season",
+  "age x bottom",
+  "step_up x strong_team",
+  "step_up x lower_tier",
+  "level_gap x strong_team"
+ ],
+ "sit": [
+  "mid_season",
+  "bottom",
+  "top",
+  "pre_form",
+  "strong_team",
+  "lower_tier"
+ ],
+ "manager_cols": [
+  "prior",
+  "exp_games",
+  "first_job",
+  "step_up",
+  "age_c",
+  "level_gap",
+  "years_out_c",
+  "same_country",
+  "prev_club_here",
+  "prior x mid_season",
+  "prior x bottom",
+  "prior x strong_team",
+  "prior x lower_tier",
+  "exp x bottom",
+  "exp x strong_team",
+  "first_job x mid_season",
+  "age x bottom",
+  "step_up x strong_team",
+  "step_up x lower_tier",
+  "level_gap x strong_team"
+ ],
+ "interactions": {
+  "prior x mid_season": [
+   "prior",
+   "mid_season"
+  ],
+  "prior x bottom": [
+   "prior",
+   "bottom"
+  ],
+  "prior x strong_team": [
+   "prior",
+   "strong_team"
+  ],
+  "prior x lower_tier": [
+   "prior",
+   "lower_tier"
+  ],
+  "exp x bottom": [
+   "exp_games",
+   "bottom"
+  ],
+  "exp x strong_team": [
+   "exp_games",
+   "strong_team"
+  ],
+  "first_job x mid_season": [
+   "first_job",
+   "mid_season"
+  ],
+  "age x bottom": [
+   "age_c",
+   "bottom"
+  ],
+  "step_up x strong_team": [
+   "step_up",
+   "strong_team"
+  ],
+  "step_up x lower_tier": [
+   "step_up",
+   "lower_tier"
+  ],
+  "level_gap x strong_team": [
+   "level_gap",
+   "strong_team"
+  ]
+ },
+ "sigma_match": 1.21,
+ "note": "points per game above expectation over a new manager's first 19 games; y19 = vs pre-season rating, y19_sq = vs squad-value expectation"
+}

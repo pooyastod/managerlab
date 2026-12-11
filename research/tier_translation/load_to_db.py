@@ -1,0 +1,40 @@
+"""Load the research outputs into the database (re-run after re-running the analysis). Every table is replaced."""
+import pathlib, sys, time
+import pandas as pd
+ROOT = pathlib.Path(__file__).resolve().parents[2]; sys.path.insert(0, str(ROOT))
+from database.connection import engine
+O = pathlib.Path(__file__).resolve().parent / "out"
+def put(df, name):
+    t = time.time(); df.to_sql(name, engine, if_exists="replace", index=False, method="multi", chunksize=max(1, 30000 // max(1, df.shape[1])))
+    print(f"  {name}: {len(df):,} rows ({time.time() - t:.0f}s)", flush=True)
+# step 1 and follow-ups
+r = pd.read_csv(O / "ratings_full.csv").merge(pd.read_csv(O / "team_season_expect.csv")[["club_id","season","move","s_exp","s_prev_filt"]], on=["club_id","season"], how="left")
+put(r.rename(columns={"s": "strength", "s_exp": "strength_expected_preseason", "s_prev_filt": "strength_prev_filtered"}), "team_season_ratings")
+s = pd.read_csv(O / "spells_op.csv"); s["op_shrunk"] = s.op * s.n / (s.n + 46)
+put(s.rename(columns={"n": "games", "op": "pts_above_exp_per_game", "opgd": "gd_above_exp_per_game", "op_shrunk": "pts_above_exp_shrunk", "xppg": "expected_ppg"}), "manager_spell_performance")
+put(pd.read_csv(O / "ppg_translation.csv"), "tier_ppg_translation")
+put(pd.read_csv(O / "squad_values.csv").rename(columns={"value": "squad_value_eur", "players": "players_counted"}), "club_squad_values")
+put(pd.read_csv(O / "hires_model.csv"), "manager_hires")
+put(pd.read_csv(O / "xi_spells.csv"), "manager_spell_components")
+# values, inflation, transfers, players (Transfermarkt export, money nominal / real 2025 eur / market-adjusted 2025)
+put(pd.read_csv(O / "inflation.csv"), "inflation_index")
+put(pd.read_csv(O / "squad_snapshots.csv.gz", parse_dates=["month"]), "club_squad_snapshots")
+put(pd.read_csv(O / "league_values_monthly.csv.gz", parse_dates=["month"]), "league_values_monthly")
+put(pd.read_csv(O / "league_values_season.csv.gz"), "league_values_season")
+put(pd.read_csv(O / "club_season_transfers.csv.gz"), "club_season_transfers")
+put(pd.read_csv(O / "tm_club_map.csv"), "tm_club_map")
+put(pd.read_csv(O / "players_tm.csv.gz", parse_dates=["date_of_birth", "contract_expiration_date"]), "players_tm")
+put(pd.read_csv(O / "transfers_enriched.csv.gz", parse_dates=["transfer_date"]), "transfers_tm")
+put(pd.read_csv(O / "player_values.csv.gz", parse_dates=["date"]), "player_values_tm")
+put(pd.read_csv(O / "club_window_transfers.csv.gz", parse_dates=["open_month"]), "club_window_transfers")
+put(pd.read_csv(O / "league_window_transfers.csv.gz"), "league_window_transfers")
+put(pd.read_csv(O / "hire_vars.csv"), "hire_variables")
+put(pd.read_csv(O / "decision_data.csv"), "decision_model_hires")
+put(pd.read_csv(O / "decision_club_context.csv"), "decision_club_context")
+put(pd.read_csv(O / "decision_manager_profiles.csv"), "decision_manager_profiles")
+put(pd.read_csv(O / "decision_validation.csv"), "decision_model_validation")
+put(pd.read_csv(O / "club_phase_state.csv.gz"), "club_phase_state")
+put(pd.read_csv(O / "group_gains.csv"), "hire_variable_group_tests")
+put(pd.read_csv(O / "group_coefs.csv"), "hire_variable_effects")
+put(pd.read_csv(O / "fit_interactions.csv"), "hire_fit_interactions")
+print("loaded:", len(r), "team-season ratings;", len(s), "spells; all value tables done")

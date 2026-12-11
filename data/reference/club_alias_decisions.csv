@@ -1,0 +1,137 @@
+country,wikidata_qid,wikidata_label,canonical_name,decided_by
+Spain,Q257984,Gimnàstic de Tarragona,Gimnastic,claude-proposed
+Turkey,Q495299,Galatasaray S.K.,Galatasaray,claude-proposed
+Italy,Q1457,U.C. Sampdoria,Sampdoria,claude-proposed
+Germany,Q15789,FC Bayern Munich,Bayern Munchen,claude-proposed
+Spain,Q8682,Real Madrid Club de Fútbol,Real Madrid,claude-proposed
+France,Q132885,Olympique de Marseille,Olympique Marseille,claude-proposed
+Portugal,Q131499,S.L. Benfica,Benfica,claude-proposed
+Italy,Q631,Inter Milan,Inter,claude-proposed
+Spain,Q8780,RCD Espanyol de Barcelona,Espanyol Barcelona,claude-proposed
+Italy,Q1893,Bologna F.C. 1909,Bologna FC,claude-proposed
+Italy,Q1886,Atalanta BC,Atalanta,claude-proposed
+Turkey,Q6601875,Fenerbahçe Istanbul,Fenerbahce,claude-proposed
+Italy,Q2693,Parma Calcio 1913,Parma FC,claude-proposed
+Italy,Q2609,SS Lazio,Lazio Roma,claude-proposed
+France,Q704,Olympique Lyonnais,Olympique Lyon,claude-proposed
+Spain,Q12278,Sporting de Gijón,Sporting Gijon,claude-proposed
+Germany,Q104761,Bayer 04 Leverkusen,Bayer Leverkusen,claude-proposed
+Belgium,Q187528,R.S.C. Anderlecht,Anderlecht,claude-proposed
+France,Q19509,Stade Rennais F.C.,Stade Rennes,claude-proposed
+Belgium,Q190561,Standard Liège,Standard,claude-proposed
+Greece,Q19628,Olympiacos F.C.,Olympiakos,claude-proposed
+Italy,Q501245,Venezia F.C.,AC Venezia,claude-proposed
+Spain,Q8760,Deportivo de A Coruña,Deportivo La Coruna,claude-proposed
+Turkey,Q172567,Beşiktaş J.K.,Besiktas,claude-proposed
+Portugal,Q75684,S.C. Braga,Sp Braga,claude-proposed
+France,Q172476,FC Girondins de Bordeaux,Girondins Bordeaux,claude-proposed
+Italy,Q8603,US Sassuolo Calcio,Sassuolo Calcio,claude-proposed
+Italy,Q2674,Palermo F.C.,US Palermo,claude-proposed
+Spain,Q10407,Unión Deportiva Almería,UD Almeria,claude-proposed
+Netherlands,Q134241,Feyenoord Rotterdam,Feyenoord,claude-proposed
+Belgium,Q190916,Club Brugge K.V.,Club Brugge,claude-proposed
+France,Q208228,Stade de Reims,Stade Reims,claude-proposed
+Italy,Q2710,Delfino Pescara 1936,Pescara Calcio,claude-proposed
+Spain,Q8723,Real Betis Balompié,Real Betis,claude-proposed
+Italy,Q16344,A.C. Perugia Calcio,AC Perugia,claude-proposed
+Germany,Q702455,RB Leipzig,RasenBallsport Leipzig,claude-proposed
+France,Q126334,RC Strasbourg Alsace,RC Strasbourg,claude-proposed
+Spain,Q8687,Athletic Club,Athletic Bilbao,claude-proposed
+Germany,Q101959,Borussia Mönchengladbach,Bor. Monchengladbach,claude-proposed
+Belgium,Q18232,KAA Gent,Gent,claude-proposed
+Greece,Q280679,PAS Giannina F.C.,Giannina,claude-proposed
+Italy,Q6630,Ascoli Calcio 1898 FC,Ascoli Calcio,claude-proposed
+France,Q19513,Montpellier Hérault Sport Club,Montpellier HSC,claude-proposed
+Italy,Q847587,U.S. Salernitana 1919,Salernitana Calcio 1919,claude-proposed
+Italy,Q2018,Catania FC,Calcio Catania,claude-proposed
+Belgium,Q732002,Royal Antwerp F.C.,Antwerp,claude-proposed
+Belgium,Q364698,Cercle Brugge K.S.V.,Cercle Brugge,claude-proposed
+Belgium,Q216032,K.R.C. Genk,Genk,claude-proposed
+Netherlands,Q219233,SBV Vitesse,Vitesse,claude-proposed
+Spain,Q223620,Deportivo Alavés,CD Alaves,claude-proposed
+Spain,Q12236,Racing de Santander,Racing Santander,claude-proposed
+Spain,Q460448,Cádiz Club de Fútbol,Cadiz CF,claude-proposed
+England,Q48932,Cheltenham Town F.C.,Cheltenham,claude-proposed
+Spain,Q576285,Albacete Balompié,Albacete,claude-proposed
+Greece,Q757320,Asteras Tripoli F.C.,Asteras Tripolis,claude-proposed
+Turkey,Q272712,Çaykur Rizespor,Rizespor,claude-proposed
+Turkey,Q492826,MKE Ankaragücü,Ankaragucu,claude-proposed
+Italy,Q1120838,Como 1907,Como Calcio,claude-proposed
+Turkey,Q138230,Kasımpaşa S.K.,Kasimpasa,claude-proposed
+Germany,Q22707,TSG 1899 Hoffenheim,1899 Hoffenheim,claude-proposed
+Belgium,Q2195773,Royal Excel Mouscron,Mouscron,claude-proposed
+Portugal,Q634829,G.D. Estoril Praia,Estoril,claude-proposed
+Italy,Q2756,Siena FC,AC Siena,claude-proposed
+Greece,Q201584,AEK Athens F.C.,AEK,claude-proposed
+Spain,Q10286,Club Atlético Osasuna,CA Osasuna,claude-proposed
+Belgium,Q138248,Sint-Truidense V.V.,St Truiden,claude-proposed
+Belgium,Q113000,KV Mechelen,Mechelen,claude-proposed
+Greece,Q931704,OFI Crete F.C.,OFI,claude-proposed
+Germany,Q170134,SV Waldhof Mannheim,Waldhof Mannheim,claude-proposed
+Germany,Q51976,SV Werder Bremen,Werder Bremen,claude-proposed
+Belgium,Q618620,K.V. Kortrijk,Kortrijk,claude-proposed
+Netherlands,Q318348,N.E.C.,NEC Nijmegen,claude-proposed
+Spain,Q8749,RC Celta de Vigo,Celta Vigo,claude-proposed
+Netherlands,Q370712,Excelsior Rotterdam,SBV Excelsior,claude-proposed
+France,Q193377,Stade Malherbe Caen,SM Caen,claude-proposed
+Portugal,Q740637,C.D. Santa Clara,Santa Clara,claude-proposed
+Belgium,Q509170,Sportkring Beveren,Beveren,claude-proposed
+Italy,Q29390,A.C.R. Messina,FC Messina,claude-proposed
+France,Q218372,Stade Brestois 29,Stade Brest,claude-proposed
+Portugal,Q371136,F.C. Paços de Ferreira,Pacos Ferreira,claude-proposed
+Belgium,Q1423718,K.A.S. Eupen,Eupen,claude-proposed
+Turkey,Q641373,Gençlerbirliği S.K.,Genclerbirligi,claude-proposed
+England,Q9426,Stevenage F.C.,Stevenage Borough,claude-proposed
+Italy,Q2037,AC ChievoVerona,Chievo Verona,claude-proposed
+Spain,Q11971,Sociedad Deportiva Huesca,SD Huesca,claude-proposed
+Portugal,Q216503,C.S. Marítimo,Maritimo,claude-proposed
+Portugal,Q1023227,CD Tondela,Tondela,claude-proposed
+Turkey,Q1398111,Fatih Karagümrük S.K.,Karagumruk SK,claude-proposed
+Belgium,Q19585,Royal Charleroi S.C.,Charleroi,claude-proposed
+Italy,Q8476,AS Reggina 1914,Reggina Calcio,claude-proposed
+Turkey,Q344328,İstanbulspor A.Ş.,Istanbulspor,claude-proposed
+Spain,Q929753,Sociedad Deportiva Compostela,SD Compostela,claude-proposed
+France,Q459148,En Avant de Guingamp,EA Guingamp,claude-proposed
+Belgium,Q196160,Royale Union Saint-Gilloise,Royal Union Saint-Gilloise,claude-proposed
+Belgium,Q370206,KV Oostende,Oostende,claude-proposed
+Turkey,Q1423118,Göztepe S.K.,Goztep,claude-proposed
+Greece,Q6481836,P.A.S. Lamia 1964,Lamia,claude-proposed
+France,Q19523,A.S. Nancy-Lorraine,AS Nancy,claude-proposed
+Portugal,Q216459,C.D. Nacional,Nacional,claude-proposed
+Belgium,Q376635,S.V. Zulte Waregem,Waregem,claude-proposed
+Greece,Q219926,Aris Thessaloniki F.C.,Aris,claude-proposed
+Italy,Q20706646,A.C. Ancona,Ancona Calcio,claude-proposed
+Italy,Q6641,SSC Bari,AS Bari,claude-proposed
+Germany,Q600149,FC Bayern Munich,Bayern Munchen,claude-proposed
+France,Q501693,ES Troyes AC,ESTAC Troyes,claude-proposed
+Italy,Q289707,A.C. Reggiana 1919,AC Reggiana,claude-proposed
+Belgium,Q2268833,K Beerschot VA,Beerschot VA,claude-proposed
+Greece,Q1547133,Athens Kallithea F.C.,Kallithea,claude-proposed
+Spain,Q852079,Burgos CF,Real Burgos,claude-proposed
+Portugal,Q243235,Associação Académica de Coimbra – O.A.F.,Academica,claude-proposed
+Germany,Q316865,SC Preußen Münster,Preussen Munster,claude-proposed
+Italy,Q652516,Benevento Calcio,Benevento,claude-proposed
+Portugal,Q211401,U.D. Leiria,Leiria,claude-proposed
+Portugal,Q1023163,Clube Desportivo das Aves,Aves,claude-proposed
+Turkey,Q352251,Adana Demirspor,Ad. Demirspor,claude-proposed
+France,Q19512,FC Sochaux-Montbéliard,FC Sochaux,claude-proposed
+Italy,Q6767,US Livorno 1915,AS Livorno,claude-proposed
+Belgium,Q221940,K.S.C. Lokeren Oost-Vlaanderen,Lokeren,claude-proposed
+Belgium,Q725018,Lierse S.K.,Lierse,claude-proposed
+Scotland,Q867876,Greenock Morton F.C.,Morton,claude-proposed
+Turkey,Q1404649,Fenerbahçe S.K.,Fenerbahce,claude-proposed
+Belgium,Q849544,K.V.C. Westerlo,Westerlo,claude-proposed
+France,Q210864,Le Mans F.C.,Le Mans UC 72,claude-proposed
+Greece,Q987939,Ionikos Nikaia F.C.,Ionikos,claude-proposed
+Germany,Q161034,SV Wacker Burghausen,Wacker Burghausen,claude-proposed
+Turkey,Q301332,Kardemir Karabükspor,Karabukspor,claude-proposed
+Portugal,Q216510,C.F. Os Belenenses,Belenenses,claude-proposed
+Netherlands,Q3352095,Omniworld Almere,Almere City,claude-proposed
+England,Q18521,Macclesfield Town F.C.,Macclesfield,claude-proposed
+Spain,Q2917880,Salamanca CF UDS,UD Salamanca,claude-proposed
+Belgium,Q925973,RFC Seraing,Seraing,claude-proposed
+Scotland,Q282126,Stirling Albion F.C.,Stirling,claude-proposed
+Scotland,Q1046939,Raith Rovers F.C.,Raith Rvs,claude-proposed
+Scotland,Q498473,Hamilton Academical F.C.,Hamilton,claude-proposed
+Spain,Q12249,Recreativo de Huelva,Recreativo Huelva,claude-proposed
+Belgium,Q685182,K. Beerschot V.A.C.,Beerschot VA,claude-proposed

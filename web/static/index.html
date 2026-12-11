@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>managerlab</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Crect width=%2264%22 height=%2264%22 rx=%2216%22 fill=%22%23050507%22/%3E%3Ccircle cx=%2232%22 cy=%2232%22 r=%2214%22 fill=%22%23c9a7f2%22/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/static/app.css">
+</head><body>
+<div class="frame">
+  <header class="top">
+    <a class="brand" href="#/">managerlab</a>
+    <nav class="pills" id="nav">
+      <a href="#/" data-r="">Overview</a><a href="#/finder" data-r="finder">Manager finder</a><a href="#/managers" data-r="managers">Managers</a><a href="#/players" data-r="players">Players</a><a href="#/clubs" data-r="clubs">Clubs</a><a href="#/competitions" data-r="competitions">Competitions</a><a href="#/leagues" data-r="leagues">Leagues</a><a href="#/rankings" data-r="rankings">Rankings</a><a href="#/hire" data-r="hire">Hiring</a><a href="http://localhost:8503" target="_blank" rel="noopener">Corrections</a>
+    </nav>
+    <div class="right">
+      <form class="search" id="gsearch"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg><input id="gq" placeholder="Find a manager or player" autocomplete="off"></form>
+      <label class="chip"><span class="chip-t"><b>Include</b><small>attribution level</small></span>
+        <select id="levels"><option value="high">High only</option><option value="medium" selected>High + medium</option><option value="low">High + medium + low</option></select></label>
+    </div>
+  </header>
+  <main id="view"><div class="loading">Loading the database...</div></main>
+</div>
+<script src="/static/app.js"></script>
+</body></html>

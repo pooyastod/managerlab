@@ -1,0 +1,23 @@
+,coef,se,p
+const,0.0622,0.0275,0.0236
+prior,0.3681,0.0969,0.0001
+exp_games,0.0005,0.0061,0.9333
+first_job,0.0234,0.038,0.5376
+step_up,-0.0526,0.0261,0.0441
+age_c,-0.0055,0.0096,0.5699
+mid_season,-0.0632,0.0164,0.0001
+bottom,-0.0722,0.0243,0.003
+top,0.1613,0.0265,0.0
+pre_form,0.0494,0.0129,0.0001
+strong_team,-0.0676,0.0698,0.3325
+lower_tier,-0.0077,0.0157,0.6262
+prior x mid_season,-0.2498,0.1263,0.048
+prior x bottom,0.1653,0.16,0.3016
+prior x strong_team,0.932,0.1979,0.0
+prior x lower_tier,-0.0867,0.1236,0.4828
+exp x bottom,0.0043,0.0065,0.5054
+exp x strong_team,-0.0015,0.0153,0.9201
+first_job x mid_season,0.0351,0.0267,0.1891
+age x bottom,-0.0062,0.018,0.7299
+step_up x strong_team,0.0587,0.0716,0.4119
+step_up x lower_tier,-0.0233,0.0229,0.3095

@@ -7,6 +7,14 @@ import pathlib
 import gradio as gr
 import pandas as pd
 
+try:                                   # Hugging Face ZeroGPU hardware refuses to start without one @spaces.GPU function;
+    import spaces                      # this app needs no GPU, so the function below is never called
+    @spaces.GPU
+    def _unused_gpu_hook():
+        return None
+except ImportError:
+    pass
+
 HERE = pathlib.Path(__file__).resolve().parent
 D = HERE / "data" if (HERE / "data" / "scenarios.parquet").exists() else HERE   # data/ or next to app.py
 S = pd.read_parquet(D / "scenarios.parquet")

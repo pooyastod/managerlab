@@ -88,24 +88,136 @@ Model: the results-based hiring simulator from [managerlab](https://github.com/p
 Only model output is published here; no match data. Sources, credits and licences: [NOTICE.md](https://github.com/pooyastod/managerlab/blob/main/NOTICE.md). Results include data from engsoccerdata (James P. Curley, non-commercial use), OpenFootball, footballcsv / David Schoch (ODC-By), Wikipedia (CC BY-SA 4.0), Wikidata (CC0) and the team sheets in David Cariboo's Transfermarkt datasets. Built by Pouya Sotoudeh. Non-commercial demo.
 """
 
-with gr.Blocks(title="managerlab: hiring simulator") as demo:
-    gr.Markdown(INTRO)
-    with gr.Row():
-        lg = gr.Dropdown(LEAGUES, value="Premier League", label="League")
-        se = gr.Dropdown(SEASONS, value=SEASONS[0], label="Season")
-        cl = gr.Dropdown([], label="Club")
-    with gr.Row():
-        si = gr.Radio(list(SIT), value="Mid-season (1 December)", label="Decision point")
-        av = gr.Radio(list(AVAIL), value="Anyone", label="Who counts as available")
-    note = gr.Markdown()
-    table = gr.Dataframe(interactive=False, wrap=True)
-    gr.Markdown(FOOT)
+# ---------------------------------------------------------------- hot seat (live, rebuilt from Wikipedia)
+import datetime as _dt, json as _json, threading as _th, time as _time
+import live as LIVE
+
+LIVE_FILE = LIVE.CACHE / "live_state.json"
+_live = {"state": None, "running": False, "log": [], "error": None}
+REFRESH_HOURS = 24
+
+
+def _load_saved():
+    try:
+        _live["state"] = _json.loads(LIVE_FILE.read_text())
+    except Exception:
+        pass
+
+
+def _refresh_loop():
+    while True:
+        st = _live["state"]
+        age = None
+        if st and st.get("_built"):
+            age = (_dt.datetime.now(_dt.timezone.utc) - _dt.datetime.fromisoformat(st["_built"])).total_seconds() / 3600
+        if age is None or age >= REFRESH_HOURS:
+            _live["running"] = True; _live["log"] = []
+            try:
+                new = LIVE.build_all(log=lambda *a: _live["log"].append(" ".join(map(str, a))))
+                LIVE.CACHE.mkdir(exist_ok=True); LIVE_FILE.write_text(_json.dumps(new))
+                _live["state"] = new; _live["error"] = None
+            except Exception as e:
+                _live["error"] = repr(e)[:300]
+            _live["running"] = False
+        _time.sleep(1800)
+
+
+def _pct(x):
+    return "" if x is None else f"{100 * x:.0f}%"
+
+
+def hot_seat(league_name):
+    st = _live["state"]
+    lg = next((k for k, v in LIVE.LEAGUES.items() if v == league_name), None)
+    if not st or lg not in st:
+        msg = "Building the season from Wikipedia: the first build takes a few minutes. Press **Refresh** in a moment."
+        if _live["log"]: msg += f" ({len(_live['log'])} of {len(LIVE.LEAGUES)} leagues done)"
+        if _live["error"]: msg = f"The last update failed: {_live['error']}"
+        return msg, pd.DataFrame(), pd.DataFrame()
+    d = st[lg]
+    if not d or "table" not in d:
+        return f"No data for this league right now ({(d or {}).get('error', 'not built')}).", pd.DataFrame(), pd.DataFrame()
+    T = pd.DataFrame(d["table"])
+    T = T.sort_values("risk5", ascending=False, na_position="last")
+    out = pd.DataFrame({
+        "Club": T.club, "Manager": [m + (" (caretaker)" if i else "") if m else "" for m, i in zip(T.manager, T.interim)],
+        "Pos": T.pos, "Expected pos": T.exp_pos, "Played": T.played, "Pts": T.pts,
+        "Pts/game vs exp.": [("" if pd.isna(v) else f"{v:+.2f}") for v in T.get("vs_exp", pd.Series(index=T.index, dtype=float))],
+        "Last 5 vs exp.": [("" if pd.isna(v) else f"{v:+.2f}") for v in T.get("last5", pd.Series(index=T.index, dtype=float))],
+        "Games in charge": T.get("in_charge", pd.Series(index=T.index)).astype("Int64"),
+        "Gone within 5 games": [("caretaker" if i else _pct(r if pd.notna(r) else None)) for r, i in zip(T.get("risk5", pd.Series(index=T.index)), T.interim)],
+    })
+    dep = pd.DataFrame(d["departures"])
+    if len(dep):
+        dep = pd.DataFrame({"Week of": dep.week_of, "Club": dep.club, "Manager who left": dep.manager, "Replaced by": dep.replaced_by,
+                            "Model's risk the week before": [_pct(x) for x in dep.risk5_before],
+                            "Rank in league that week": [(f"{int(r)} of {int(n)}" if pd.notna(r) else "") for r, n in zip(dep.rank_before, dep["of"])]})
+    built = st.get("_built", "")[:16].replace("T", " ")
+    art = d["article"].replace(" ", "_")
+    note = (f"**{league_name} {LIVE.LABEL}**: {d['matches']} matches. Rebuilt {built} UTC from the Wikipedia articles "
+            f"[{d['article']}](https://en.wikipedia.org/w/index.php?oldid={d['revs'][0]})"
+            + (f" and [{d['results_page']}](https://en.wikipedia.org/w/index.php?oldid={d['revs'][1]})" if d['results_page'] != d['article'] else "")
+            + " (CC BY-SA 4.0). Refreshes once a day.")
+    if d.get("unmapped"): note += f" Teams not recognised: {', '.join(d['unmapped'])}."
+    return note, out, dep
+
+
+HOT_INTRO = """
+# Hot seat: who's next to go?
+
+For every club in six leagues, the chance that the manager is **gone within the next five league games**, from a model of
+**1,345 in-season departures** in 11 countries (2012-13 to 2025-26). Tested on the last five seasons it never saw, it ranks well
+(AUC 0.84, against 0.71 for league position alone): the three highest-risk managers in a league in a given week left within five games
+**13%** of the time, against 5% for everyone.
+
+**What drives it:** the last five games against expectation (the strongest signal), the manager's record at the club, how far
+the club sits below its expected position, tenure (the longer in charge, the higher the risk once results turn), how often the club
+changed manager lately, and top-flight pressure.
+
+**The finding behind it: clubs react to luck.** Split points into what a club's goal difference usually brings and the rest
+(winning or losing the close games), and clubs respond to the lucky or unlucky part about as strongly as to real performance,
+even though that part predicts almost nothing about the next ten games. Details: `docs/07_sacking.md` on GitHub.
+
+**What it can't see:** board politics, a manager about to resign or leave for another job, injuries, and everything off the pitch.
+Caretakers are shown but not scored. Results and managers come from Wikipedia, dated by its weekly page history, so a result
+counts from the week it first appeared.
+"""
+
+
+with gr.Blocks(title="managerlab: hiring simulator and hot seat") as demo:
+    with gr.Tabs():
+        with gr.Tab("Hiring simulator"):
+            gr.Markdown(INTRO)
+            with gr.Row():
+                lg = gr.Dropdown(LEAGUES, value="Premier League", label="League")
+                se = gr.Dropdown(SEASONS, value=SEASONS[0], label="Season")
+                cl = gr.Dropdown([], label="Club")
+            with gr.Row():
+                si = gr.Radio(list(SIT), value="Mid-season (1 December)", label="Decision point")
+                av = gr.Radio(list(AVAIL), value="Anyone", label="Who counts as available")
+            note = gr.Markdown()
+            table = gr.Dataframe(interactive=False, wrap=True)
+        with gr.Tab("Hot seat (updated daily)"):
+            gr.Markdown(HOT_INTRO)
+            with gr.Row():
+                hl = gr.Dropdown(list(LIVE.LEAGUES.values()), value="Premier League", label="League", scale=3)
+                hb = gr.Button("Refresh", scale=1)
+            hnote = gr.Markdown()
+            htable = gr.Dataframe(interactive=False, wrap=True)
+            gr.Markdown("### Managers who left this season, and what the model said the week before")
+            hdep = gr.Dataframe(interactive=False, wrap=True)
+    gr.Markdown(FOOT + "\nHot seat: results and managers from Wikipedia (CC BY-SA 4.0), current season; the model and pre-season strengths are frozen from managerlab.")
 
     for c in (lg, se):
         c.change(clubs_for, [lg, se], cl)
     for c in (cl, si, av):
         c.change(ranking, [lg, se, cl, si, av], [note, table])
-    demo.load(clubs_for, [lg, se], cl).then(ranking, [lg, se, cl, si, av], [note, table])
+    hl.change(hot_seat, hl, [hnote, htable, hdep])
+    hb.click(hot_seat, hl, [hnote, htable, hdep])
+    demo.load(clubs_for, [lg, se], cl).then(ranking, [lg, se, cl, si, av], [note, table]).then(hot_seat, hl, [hnote, htable, hdep])
+
+_load_saved()
+_th.Thread(target=_refresh_loop, daemon=True).start()
 
 if __name__ == "__main__":
     demo.launch(theme=gr.themes.Soft())

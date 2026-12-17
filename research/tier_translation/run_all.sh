@@ -25,6 +25,10 @@ for s in fit_data fit_model fit_robust xi xi_carry odds_cmp odds_hire sacking sa
 # 4. hiring simulator, players, full decision model, as-of tables
 for s in simulator player_tables hire_vars groups_model fit_interactions decision_features decision_model asof_tables decision_context similar_record manager_player_stats band_thresholds; do run $s; done
 
+# 5. who gets sacked (doc 7) and the frozen inputs of the live hot seat (space/data/live_base.json)
+run sack_model
+python3 build_live_base.py
+
 # scripts write some tables next to themselves and some to out/: collect everything in out/ (what load_to_db.py and the app read)
 for f in *.csv *.csv.gz; do [ -f "$f" ] && cp "$f" out/; done
 echo "=== done: outputs in research/tier_translation/out/"

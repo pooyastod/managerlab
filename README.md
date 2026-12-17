@@ -5,7 +5,7 @@ A football-manager analytics project built from free, public data. It covers 11 
 1. **A research question.** How does a manager's performance at one level translate to another? And which manager suits which club, in which league position?
 2. **A local web app (managerlab)** for exploring it: manager, club and player pages, every league on one strength scale, rankings against expectation, and a hiring simulator that ranks candidates for any club at any date.
 
-**▶ Try the hiring simulator online:** [huggingface.co/spaces/pooyastod/managerlab](https://huggingface.co/spaces/pooyastod/managerlab). It's a lighter demo of the results-based model, with precomputed lists for 12 leagues from 2012-13 to 2026-27 (see [`space/`](space/)).
+**▶ Try it online:** [huggingface.co/spaces/pooyastod/managerlab](https://huggingface.co/spaces/pooyastod/managerlab). The **hiring simulator** has precomputed lists for 12 leagues from 2012-13 to 2026-27, and the **hot seat** shows each manager's chance of being gone within five games in six leagues, rebuilt daily from Wikipedia (see [`space/`](space/) and [doc 7](docs/07_sacking.md)).
 
 ![Hiring simulator: candidates for Tottenham Hotspur before the 2026-27 season, ranked by predicted points above expectation over their first 19 games](docs/img/hiring.png)
 
@@ -29,6 +29,7 @@ Managers are never judged on raw points. Every match has an expected result, fro
 - **No specific "fit" was found.** Style, squad age, money, the players a manager uses, or a record at similar clubs: none of these improves the ranking on later hires the model never saw.
 - On those later hires, the top fifth of ranked candidates beat the bottom fifth by about **0.1 points per game**, roughly 2 points over 19 games. It's real, but small.
 - **Mid-season sackings:** the "new manager bounce" is mostly regression to the mean. Against fair controls, the effect of a change is about zero.
+- **Who gets sacked, and why.** A model of 1,345 in-season departures ranks the manager who leaves among the three highest-risk in his league **two times in three** on seasons it never saw (AUC 0.84). Clubs react to **luck** (points beyond what the goal difference usually brings) about as strongly as to performance, though luck predicts almost nothing about the next ten games. See [doc 7](docs/07_sacking.md).
 
 ## The app
 | Every league on one scale | A manager against expectation |
@@ -44,6 +45,7 @@ Managers are never judged on raw points. Every match has an expected result, fro
 | [4. Results](docs/04_results.md) | the full results with numbers and uncertainty |
 | [5. Limits](docs/05_limits.md) | what the data and the method can't do |
 | [6. Reproduce](docs/06_reproduce.md) | rebuild everything from the raw sources, and the repository layout |
+| [7. Who gets sacked?](docs/07_sacking.md) | a sacking model, the luck finding, and the live hot seat that updates itself |
 
 ## Quick start
 ```bash

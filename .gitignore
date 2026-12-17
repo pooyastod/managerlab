@@ -38,6 +38,12 @@ research/tier_translation/out/*
 !research/tier_translation/out/realistic_bands.json
 !research/tier_translation/out/similar_record.json
 !research/tier_translation/out/player_measures.json
+!research/tier_translation/out/sack_model.json
+!research/tier_translation/out/sack_validation.csv
+!research/tier_translation/out/sack_calibration.csv
+!research/tier_translation/out/sack_outcome_bias.csv
+!research/tier_translation/out/sack_recall.csv
+!research/tier_translation/out/sack_league_offsets.csv
 
 # ---- one-off local scripts and internal notes ----
 *.command
@@ -74,3 +80,4 @@ __pycache__/
 !space/data/rankings.parquet
 !space/data/scenarios.parquet
 space/data/*_*.parquet
+space/cache/

@@ -1,0 +1,121 @@
+league,link,name,club_id,ours
+England:1,Arsenal F.C.,Arsenal,5,Arsenal
+England:1,Aston Villa F.C.,Aston Villa,6,Aston Villa
+England:1,AFC Bournemouth,Bournemouth,1,AFC Bournemouth
+England:1,Brentford F.C.,Brentford,16,Brentford
+England:1,Brighton & Hove Albion F.C.,Brighton & Hove Albion,17,Brighton & Hove Albion
+England:1,Chelsea F.C.,Chelsea,28,Chelsea
+England:1,Coventry City F.C.,Coventry City,33,Coventry City
+England:1,Crystal Palace F.C.,Crystal Palace,36,Crystal Palace
+England:1,Everton F.C.,Everton,41,Everton
+England:1,Fulham F.C.,Fulham,45,Fulham
+England:1,Hull City A.F.C.,Hull City,53,Hull City
+England:1,Ipswich Town F.C.,Ipswich Town,54,Ipswich Town
+England:1,Leeds United F.C.,Leeds United,56,Leeds United
+England:1,Liverpool F.C.,Liverpool,60,Liverpool
+England:1,Manchester City F.C.,Manchester City,64,Manchester City
+England:1,Manchester United F.C.,Manchester United,65,Manchester United
+England:1,Newcastle United F.C.,Newcastle United,71,Newcastle United
+England:1,Nottingham Forest F.C.,Nottingham Forest,75,Nottingham Forest
+England:1,Sunderland A.F.C.,Sunderland,100,Sunderland
+England:1,Tottenham Hotspur F.C.,Tottenham Hotspur,105,Tottenham Hotspur
+England:2,Birmingham City F.C.,Birmingham City,10,Birmingham City
+England:2,Blackburn Rovers F.C.,Blackburn Rovers,11,Blackburn Rovers
+England:2,Bolton Wanderers F.C.,Bolton Wanderers,13,Bolton Wanderers
+England:2,Bristol City F.C.,Bristol City,18,Bristol City
+England:2,Burnley F.C.,Burnley,21,Burnley
+England:2,Cardiff City F.C.,Cardiff City,25,Cardiff City
+England:2,Charlton Athletic F.C.,Charlton Athletic,27,Charlton Athletic
+England:2,Derby County F.C.,Derby County,39,Derby County
+England:2,Lincoln City F.C.,Lincoln City,59,Lincoln City
+England:2,Norwich City F.C.,Norwich City,74,Norwich City
+England:2,Middlesbrough F.C.,Middlesbrough,67,Middlesbrough
+England:2,Millwall F.C.,Millwall,68,Millwall
+England:2,Portsmouth F.C.,Portsmouth,82,Portsmouth
+England:2,Preston North End F.C.,Preston North End,83,Preston North End
+England:2,Queens Park Rangers F.C.,Queens Park Rangers,84,Queens Park Rangers
+England:2,Sheffield United F.C.,Sheffield United,92,Sheffield United
+England:2,Southampton F.C.,Southampton,95,Southampton
+England:2,Stoke City F.C.,Stoke City,99,Stoke City
+England:2,Swansea City A.F.C.,Swansea City,102,Swansea City
+England:2,Watford F.C.,Watford,108,Watford
+England:2,West Bromwich Albion F.C.,West Bromwich Albion,109,West Bromwich Albion
+England:2,West Ham United F.C.,West Ham United,110,West Ham United
+England:2,Wolverhampton Wanderers F.C.,Wolverhampton Wanderers,113,Wolverhampton Wanderers
+England:2,Wrexham A.F.C.,Wrexham,114,Wrexham
+France:1,Angers SCO,Angers,232,Angers SCO
+France:1,AJ Auxerre,Auxerre,225,AJ Auxerre
+France:1,Stade Brestois 29,Brest,264,Stade Brest
+France:1,Le Havre AC,Le Havre,250,Le Havre AC
+France:1,Le Mans FC,Le Mans,251,Le Mans UC 72
+France:1,RC Lens,Lens,259,RC Lens
+France:1,Lille OSC,Lille,252,Lille OSC
+France:1,FC Lorient,Lorient,242,FC Lorient
+France:1,Olympique Lyonnais,Lyon,256,Olympique Lyon
+France:1,Olympique de Marseille,Marseille,257,Olympique Marseille
+France:1,AS Monaco FC,Monaco,227,AS Monaco
+France:1,OGC Nice,Nice,255,OGC Nice
+France:1,Paris FC,Paris FC,657,Paris FC
+France:1,Paris Saint-Germain FC,Paris Saint-Germain,258,Paris Saint-Germain
+France:1,Stade Rennais FC,Rennes,266,Stade Rennes
+France:1,RC Strasbourg Alsace,Strasbourg,260,RC Strasbourg
+France:1,Toulouse FC,Toulouse,267,Toulouse FC
+France:1,ES Troyes AC,Troyes,238,ESTAC Troyes
+Germany:1,FC Augsburg,FC Augsburg,300,FC Augsburg
+Germany:1,1. FC Union Berlin,Union Berlin,278,1. FC Union Berlin
+Germany:1,SV Werder Bremen,Werder Bremen,357,Werder Bremen
+Germany:1,Borussia Dortmund,Borussia Dortmund,290,Borussia Dortmund
+Germany:1,SV Elversberg,SV Elversberg,334,SV Elversberg
+Germany:1,Eintracht Frankfurt,Eintracht Frankfurt,295,Eintracht Frankfurt
+Germany:1,SC Freiburg,SC Freiburg,327,SC Freiburg
+Germany:1,Hamburger SV,Hamburger SV,311,Hamburger SV
+Germany:1,TSG 1899 Hoffenheim,TSG Hoffenheim,281,1899 Hoffenheim
+Germany:1,RB Leipzig,RB Leipzig,322,RasenBallsport Leipzig
+Germany:1,Bayer 04 Leverkusen,Bayer Leverkusen,286,Bayer Leverkusen
+Germany:1,1. FSV Mainz 05,Mainz 05,279,1. FSV Mainz 05
+Germany:1,FC Bayern Munich,Bayern Munich,287,Bayern Munchen
+Germany:1,SC Paderborn 07,SC Paderborn,328,SC Paderborn 07
+Germany:1,FC Schalke 04,Schalke 04,304,FC Schalke 04
+Germany:1,VfB Stuttgart,VfB Stuttgart,350,VfB Stuttgart
+Italy:1,Atalanta BC,Atalanta,131,Atalanta
+Italy:1,Bologna FC 1909,Bologna,133,Bologna FC
+Italy:1,Cagliari Calcio,Cagliari,135,Cagliari Calcio
+Italy:1,Como 1907,Como,140,Como Calcio
+Italy:1,ACF Fiorentina,Fiorentina,125,ACF Fiorentina
+Italy:1,Frosinone Calcio,Frosinone,144,Frosinone Calcio
+Italy:1,Genoa CFC,Genoa,145,Genoa CFC
+Italy:1,Inter Milan,Inter Milan,147,Inter
+Italy:1,Juventus FC,Juventus,148,Juventus
+Italy:1,SS Lazio,Lazio,149,Lazio Roma
+Italy:1,US Lecce,Lecce,169,US Lecce
+Italy:1,AC Milan,AC Milan,119,AC Milan
+Italy:1,AC Monza,Monza,120,AC Monza
+Italy:1,SSC Napoli,Napoli,159,SSC Napoli
+Italy:1,Parma Calcio 1913,Parma,153,Parma FC
+Italy:1,AS Roma,Roma,128,AS Roma
+Italy:1,US Sassuolo Calcio,Sassuolo,163,Sassuolo Calcio
+Italy:1,Torino FC,Torino,165,Torino FC
+Italy:1,Udinese Calcio,Udinese,171,Udinese Calcio
+Italy:1,Venezia FC,Venezia,124,AC Venezia
+Spain:1,Deportivo Alavés,Alavés,177,CD Alaves
+Spain:1,Athletic Bilbao,Athletic Bilbao,174,Athletic Bilbao
+Spain:1,Atlético Madrid,Atlético Madrid,175,Atletico Madrid
+Spain:1,FC Barcelona,Barcelona,191,FC Barcelona
+Spain:1,RC Celta de Vigo,Celta Vigo,186,Celta Vigo
+Spain:1,Deportivo de A Coruña,Deportivo A Coruña,188,Deportivo La Coruna
+Spain:1,Elche CF,Elche,189,Elche CF
+Spain:1,RCD Espanyol,Espanyol,190,Espanyol Barcelona
+Spain:1,Getafe CF,Getafe,192,Getafe CF
+Spain:1,Levante UD,Levante,197,Levante UD
+Spain:1,Málaga CF,Málaga,198,Malaga CF
+Spain:1,CA Osasuna,Osasuna,176,CA Osasuna
+Spain:1,Racing de Santander,Racing Santander,200,Racing Santander
+Spain:1,Rayo Vallecano,Rayo Vallecano,201,Rayo Vallecano
+Spain:1,Real Betis,Real Betis,202,Real Betis
+Spain:1,Real Madrid CF,Real Madrid,204,Real Madrid
+Spain:1,Real Sociedad,Real Sociedad,207,Real Sociedad
+Spain:1,Sevilla FC,Sevilla,214,Sevilla FC
+Spain:1,Valencia CF,Valencia,220,Valencia CF
+Spain:1,Villarreal CF,Villarreal,221,Villarreal CF
+Germany:1,1. FC Köln,1. FC Köln,273,1. FC Koln
+Germany:1,Borussia Mönchengladbach,Borussia Mönchengladbach,289,Bor. Monchengladbach

@@ -15,3 +15,8 @@ This repository contains code, documentation, hand-made reference files (`data/r
 | Eurostat | HICP, euro area, all items, index 2025 = 100 (`prc_hicp_minr`) | Free reuse with acknowledgement. Only the July value of each year is used |
 
 The League Managers Association table that circulates on GitHub was used during development. It is not used, included or needed now.
+
+## The Hugging Face Space
+
+- **Hiring simulator:** precomputed model output only (`space/data/rankings.parquet`, `scenarios.parquet`). No match data. Every input built from Transfermarkt data and from betting odds is left out.
+- **Hot seat:** at run time the Space reads the current season's league articles and their "… table" templates from English Wikipedia through the Wikipedia API. That means results and the managers named in each article's Personnel table, with every revision used linked by its id. The tables it shows are derived from those pages and are shared under **CC BY-SA 4.0**, with credit to the Wikipedia contributors. Its frozen inputs (`space/data/live_base.json`) are aggregates from the project: pre-season strengths, managers' records and tenure as totals, and the sacking model. They contain no match rows.
